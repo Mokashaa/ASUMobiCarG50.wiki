@@ -8,6 +8,6 @@
 * An easy driving Application where the user can control the car. 
 * A function for Obstacle avoiding.
 
-## Second Phase of The Project Includes:
+### Second Phase of The Project Includes:
 
 * A line tracking application at which the car should be placed over a track and it should follow the line precisely (the track should be a simple closed track).
