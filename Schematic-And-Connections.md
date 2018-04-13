@@ -12,4 +12,4 @@
 5. Forward Left; by making the right motors faster than the left motors
 6. Forward Right; by making the left motors faster than the right motors
 
-* The obstacle avoiding technique is simple; if the ultrasonic sensor detects an obstacle on a distance less than 25 cm then the car would move backward and stop to receive a new order.
+* The obstacle avoiding technique is simple; if the ultrasonic sensor detects an obstacle on a distance less than 25 cm then the car would move backward and stop to receive a new order, this is done by a simple 'if condition' that checks the distance read by the sensor
