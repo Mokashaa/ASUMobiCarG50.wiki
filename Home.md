@@ -7,6 +7,7 @@
 
 * An easy driving Application where the user can control the car. 
 * A function for Obstacle avoiding.
+* Video: https://youtu.be/BuMWu1vVa2c
 
 ### Second Phase of The Project Includes:
 
