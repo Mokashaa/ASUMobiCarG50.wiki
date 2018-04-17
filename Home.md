@@ -12,3 +12,4 @@
 ### Second Phase of The Project Includes:
 
 * A line tracking application at which the car should be placed over a track and it should follow the line precisely (the track should be a simple closed track).
+* Video: https://www.youtube.com/watch?v=8jujmvuGttY&feature=youtu.be
