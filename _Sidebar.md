@@ -6,5 +6,5 @@
 * [[Components 2]]
 * [[Technique and Codes]]
 # Phase 3
-* [[Components 2]] 
+* [[Components 3]] 
 * [[Technique and Codes]]
