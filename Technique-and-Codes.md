@@ -1,30 +1,12 @@
-# Line Follower Codes And Techniques
-***
+![](https://user-images.githubusercontent.com/26751999/42247679-2629bfce-7f22-11e8-9265-51a9435e3441.jpg)
 
-### A line follower is basically a robotic car which can follow black lines; our main goal is to implement a robot which can follow complex tracks accurately with high speed.
-***
+### We used the photo interrupter in this phase to detect the number of pulses needed for a certain **distance** or **angle**.
 
-### we must take into our consideration:
-* sharp angles
-* T breaks
-* X breaks
-* gaps
+### **First** , we implemented a function to count the number of pulses of the sensor, then we implemented Four functions:
 
-### Basically, The technique is as follows:
-
-by the use of 5 IR sensors, 3 IR Sensors at the front of the car and 2 IR Sensors slightly after them on the left and the right of the car.
-
-The cases are as follows:
-
-* L C R  L2 R2
-* 0 0 1  X  X   :  Right
-* 0 1 1  X  X   :  Right
-* 0 0 0  1  0   :  Right
-* 0 1 0  X  X   :  Forward
-* 1 0 0  X  X   :  Left
-* 1 1 0  X  X   :  Left
-* 0 0 0  0  1   :  Left
-
-
-
-
+### Forward/Backward Distance:
+### The function calculates the number of pulses needed by a simple calculation:
+_Pulses needed = Distance needed * 0.9794 * 2_
+### The number 0.9794 is the number of pulses per distance of one revolution in centimeters : 40 Pulse/Distance.
+### After calculating the needed number of pulses, we enter a while loop that continuously reads the output of the encoder, and goes Forward/Backward, until the number of pulses needed equals the reading of the encoder, the car stops.
+### 
